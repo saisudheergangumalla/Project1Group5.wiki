@@ -1,6 +1,6 @@
-# Welcome to the Project-1-Web-Systems wiki!
+# _**Project 1 (Color Collage)**_: 
 
-_**Project 1 (Color Collage)**_: Based on the Dominant color of the user's picture(s), we are going to make a collage with pictures on the internet with similar colors related to the user's picture. It allows the users to add the tag to filter the images based on the tag.
+Based on the Dominant color of the user's picture(s), we are going to make a collage with pictures on the internet with similar colors related to the user's picture. It allows the users to add the tag to filter the images based on the tag.
 
 _**Group**_: Group 5
 
