@@ -9,3 +9,27 @@ The User Interface for application will be similar to the following mock up.
 ![image](https://user-images.githubusercontent.com/79665183/116330345-2ac3e380-a782-11eb-9a07-36db54cfd186.png)
 
 [Facebook API call: ](https://github.com/saisudheergangumalla/Project1Group5/wiki/Proposal#Facebook_API_call)
+
+{
+
+  "id": "407677310629056",
+
+  "name": "Alasply Attia"
+
+  "photos": {
+
+     "data": [
+
+          {
+
+            "created_time": "09,08,2019,13:21:06"
+
+            "name": "New York"
+
+            "id": "1947162983028"
+
+          }
+
+}
+
+
