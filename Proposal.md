@@ -5,3 +5,5 @@ Our application will use the dominant colors for a specific user photo that is r
 In addition, if time allows, we will allow the user to add a tag to refine the results displayed. For example, they can add the tag "flowers" and photos relevant to that tag will be displayed.
 
 The User Interface for application will be similar to the following mock up.
+
+![image](https://user-images.githubusercontent.com/79665183/116330345-2ac3e380-a782-11eb-9a07-36db54cfd186.png)
