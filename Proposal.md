@@ -1,0 +1,7 @@
+# Project 1 Proposal:
+
+Our application will use the dominant colors for a specific user photo that is returned from the Google vision API. We will then use that data to populate a set of images with these dominant colors in order to display a repeated theme in the images available in the user's profile.
+
+In addition, if time allows, we will allow the user to add a tag to refine the results displayed. For example, they can add the tag "flowers" and photos relevant to that tag will be displayed.
+
+The User Interface for application will be similar to the following mock up.
