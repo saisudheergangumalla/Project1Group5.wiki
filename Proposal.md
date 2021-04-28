@@ -9,7 +9,6 @@ The User Interface for application will be similar to the following mock up.
 ![image](https://user-images.githubusercontent.com/79665183/116330345-2ac3e380-a782-11eb-9a07-36db54cfd186.png)
 
 ## Facebook API call:
-
 {
 
   "id": "407677310629056",
@@ -29,7 +28,8 @@ The User Interface for application will be similar to the following mock up.
             "id": "1947162983028"
 
           }
-
+]
+}
 }
 
 
