@@ -2,10 +2,10 @@
 
 Project 1 (Color Collage): Based on the Dominant color of the user's pictures, we are going to make a collage with pictures on the internet with similar colors related to the user's picture. It allows the users to add the tag to filter the images based on the tag.
 
-Group: Group 5
+_**Group**_: Group 5
 
-Members: Sai Sudheer Gangumalla, Nihal Darendeli, Sai Rohith Ramini, Sameera Pathan
+_**Members**_: Sai Sudheer Gangumalla, Nihal Darendeli, Sai Rohith Ramini, Sameera Pathan
 
-Course: CS651 | Web Systems
+_**Course**_: CS651 | Web Systems
 
-Status: Our application is working with no bugs.
+_**Status**_: Our application is working with no bugs.
