@@ -188,7 +188,7 @@ For the above example, we will always have p = 100, and a = 27.54, b = 12.16, c 
 
 ## API to Retrieve Images with the Dominant Hex colors
 
-The API we will use is called TinEye API. We will utilize the color_search endpoint. We will use the following, where colors[n] is an array of hex values, and weights[n] is the precentages of the corresponding hex values. The 'metadata' parameter is to look up keywords that will give me more precise images. For this example, the user enters the keyword 'flowers'.
+The API we will use is called [TinEye API](https://services.tineye.com/developers/multicolorengine/what_is_multicolorengine) API. We will utilize the color_search endpoint. We will use the following, where colors[n] is an array of hex values, and weights[n] is the precentages of the corresponding hex values. The 'metadata' parameter is to look up keywords that will give me more precise images. For this example, the user enters the keyword 'flowers'.
 
 curl https://labs.tineye.com/multicolr/rest/color_search/     \
       -F "colors[0]=EDB15A"                                   \
