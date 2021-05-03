@@ -177,4 +177,13 @@ The User Interface for application will be similar to the following mock up.
 }
 
 
+### Process the data
+We have to make the top 3 hex colors percentages to add up to 100 so that we can use it in the API.
+
+![image](https://user-images.githubusercontent.com/79665183/116899383-17d76600-abfd-11eb-90ca-321b54d3ac66.png)
+
+
+
+
+
 
