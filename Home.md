@@ -10,7 +10,7 @@ _**Course**_: CS651 | Web Systems
 
 _**Status**_: Our application is working with no bugs.
 
-_**YouTube Link**_: 
+_**YouTube Link**_: https://www.youtube.com/watch?v=uZRF6BUB7_I
 
 
 _**Application Link**_: https://project-2-group-5.wl.r.appspot.com/
